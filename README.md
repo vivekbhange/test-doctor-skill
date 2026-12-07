@@ -36,7 +36,7 @@ same inputs give the same report.
 ## Install
 
 ```
-/plugin marketplace add vivekbhange-hub/test-doctor-skill
+/plugin marketplace add vivekbhange/test-doctor-skill
 /plugin install test-doctor-skill@test-doctor-skill
 ```
 

@@ -9,7 +9,7 @@
       "description": "Five skills and two agents that rank flaky tests from CI JUnit runs, list where to write tests first from coverage, find tests that cannot fail, write tests that are proven able to fail, and triage a red CI run by root cause.",
       "source": "./",
       "category": "development",
-      "homepage": "https://github.com/vivekbhange-hub/test-doctor-skill"
+      "homepage": "https://github.com/vivekbhange/test-doctor-skill"
     }
   ]
 }
